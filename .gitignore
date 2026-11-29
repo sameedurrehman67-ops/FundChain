@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+dist/
+.env
+gas-report.txt
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc

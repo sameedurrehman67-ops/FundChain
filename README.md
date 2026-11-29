@@ -1,4 +1,4 @@
-# FundChain (`py-pure`)
+# FundChain
 
 A 100% pure-Python implementation of **FundChain**, a milestone-based crowdfunding escrow platform. Contributors pledge test FUSD tokens into an isolated campaign escrow; funds are released one milestone at a time only after contributors vote to approve the creator's submitted proof.
 
